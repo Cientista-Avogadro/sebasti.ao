@@ -18,7 +18,7 @@ export function Education() {
     {
       degree: "BSc, Computer Science",
       school: "Instituto Superior Politécnico Metropolitano de Angola (ISPM), Luanda",
-      period: "2023 - 2028",
+      period: "2023 - 2029",
       status: t("inProgress"),
     },
     {

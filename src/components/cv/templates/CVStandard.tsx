@@ -34,6 +34,7 @@ const styles = StyleSheet.create({
     fontFamily: "PlexSerif",
     fontWeight: 600,
     fontSize: 19,
+    lineHeight: 1.25,
     color: colors.accent,
     letterSpacing: 1.2,
   },
