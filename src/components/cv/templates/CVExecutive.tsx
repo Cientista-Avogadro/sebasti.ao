@@ -47,6 +47,7 @@ const styles = StyleSheet.create({
     fontFamily: "PlexSerif",
     fontWeight: 600,
     fontSize: 21,
+    lineHeight: 1.25,
     letterSpacing: 1.6,
   },
   jobTitle: {

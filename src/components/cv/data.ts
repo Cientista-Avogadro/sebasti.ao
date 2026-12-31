@@ -174,7 +174,7 @@ export const cvData: Record<"en" | "pt", CVData> = {
     ],
     educationTitle: "EDUCATION",
     education: [
-      { degree: "BSc in Computer Science", school: "Instituto Superior Politecnico Metropolitano de Angola (ISPM), Luanda", detail: "2023 to 2028, in progress." },
+      { degree: "BSc in Computer Science", school: "Instituto Superior Politecnico Metropolitano de Angola (ISPM), Luanda", detail: "2023 to 2029, in progress." },
       { degree: "Technologist Degree in Systems Analysis and Development", school: "Faculdade AIEC, Brazil (online)", detail: "In progress, started Feb 2026." },
       { degree: "Technical High School Diploma in Computer Systems Management", school: "IPIL Makarenco, Luanda", detail: "2018 to 2022, final grade 17 out of 20." },
     ],
@@ -295,7 +295,7 @@ export const cvData: Record<"en" | "pt", CVData> = {
     ],
     educationTitle: "FORMAÇÃO ACADÉMICA",
     education: [
-      { degree: "Licenciatura em Ciência da Computação", school: "Instituto Superior Politécnico Metropolitano de Angola (ISPM), Luanda", detail: "2023 a 2028, em curso." },
+      { degree: "Licenciatura em Ciência da Computação", school: "Instituto Superior Politécnico Metropolitano de Angola (ISPM), Luanda", detail: "2023 a 2029, em curso." },
       { degree: "Tecnólogo em Análise e Desenvolvimento de Sistemas", school: "Faculdade AIEC, Brasil (online)", detail: "Em curso, início em Fev 2026." },
       { degree: "Ensino Médio Técnico em Gestão de Sistemas Informáticos", school: "IPIL Makarenco, Luanda", detail: "2018 a 2022, média final de 17 valores." },
     ],
