@@ -290,6 +290,14 @@
         "7": "Standardised engineering practice across the team by enforcing code review on every pull request, GitFlow branching and Docker based environments."
       }
     },
+    "devtestEngineer": {
+      "description": "Frontend web and mobile development on DevTest products and client platforms.",
+      "highlights": {
+        "1": "Built web interfaces with React.js, Next.js, Vite, TypeScript, Tailwind CSS, SCSS and Styled Components.",
+        "2": "Developed mobile applications with React Native.",
+        "3": "Worked on the coffee production ERP (Next.js, Hasura Cloud) and on Kibera, a business management and invoicing suite (Next.js, PayloadCMS)."
+      }
+    },
     "tailordeal": {
       "description": "Tech Lead of DealBusinessHub, a European marketplace for real estate and business transactions, on Blazor and .NET 8.",
       "highlights": {

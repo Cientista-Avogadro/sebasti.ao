@@ -93,7 +93,7 @@ export const cvData: Record<"en" | "pt", CVData> = {
         company: "DevTest",
         location: "Luanda, Angola",
         role: "Team Lead, Software Development & Testing | Senior Software Engineer",
-        period: "Oct 2024 to Present",
+        period: "Jan 2026 to Present",
         bullets: [
           "Lead the development and testing department, a team of under 8 engineers covering frontend, backend and QA, while also acting as Senior Software Engineer on the codebase, by owning the cycle from requirements to production release and running weekly release reviews.",
           "Shipped an agribusiness ERP for coffee production, live on 5 farms and expanding, by mapping harvest, stock and traceability workflows into a Next.js and Hasura Cloud platform.",
@@ -102,6 +102,17 @@ export const cvData: Record<"en" | "pt", CVData> = {
           "Integrated AI features into client and in house products, reducing manual handling time, by combining Hugging Face LLM inference, embedding based matching and AI assisted decision rules over PostgreSQL.",
           "Own deployment and hosting for the frontend projects delivered, including FEMB and other client sites, by managing releases on Netlify and Vercel and configuring domains and subdomains end to end.",
           "Standardised engineering practice across the team, by enforcing code review on every pull request, GitFlow branching and Docker based environments.",
+        ],
+      },
+      {
+        company: "DevTest",
+        location: "Luanda, Angola",
+        role: "Software Engineer",
+        period: "Oct 2024 to Dec 2025",
+        bullets: [
+          "Built web interfaces with React.js, Next.js, Vite, TypeScript, Tailwind CSS, SCSS and Styled Components.",
+          "Developed mobile applications with React Native.",
+          "Worked on the coffee production ERP (Next.js, Hasura Cloud) and on Kibera, a business management and invoicing suite (Next.js, PayloadCMS).",
         ],
       },
       {
@@ -203,7 +214,7 @@ export const cvData: Record<"en" | "pt", CVData> = {
         company: "DevTest",
         location: "Luanda, Angola",
         role: "Team Lead da área de Desenvolvimento e Testes | Engenheiro de Software Sénior",
-        period: "Out 2024 a Presente",
+        period: "Jan 2026 a Presente",
         bullets: [
           "Lidero a área de desenvolvimento e testes, uma equipa com menos de 8 engenheiros, abrangendo frontend, backend e QA, actuando também como Engenheiro de Software Sénior no código, ao assumir o ciclo desde os requisitos até à produção e conduzir revisões semanais de release.",
           "Coloquei em produção um ERP de agronegócio para produção de café, activo em 5 fazendas e a crescer, ao mapear os fluxos de colheita, stock e rastreabilidade numa plataforma em Next.js e Hasura Cloud.",
@@ -212,6 +223,17 @@ export const cvData: Record<"en" | "pt", CVData> = {
           "Integrei funcionalidades de IA nos produtos dos clientes e internos, reduzindo o tratamento manual, ao combinar inferência de LLM da Hugging Face, correspondência por embeddings e regras de decisão assistida por IA sobre PostgreSQL.",
           "Assumo a hospedagem e o deployment dos projectos de frontend entregues, incluindo o FEMB e outros sites de clientes, ao gerir releases em Netlify e Vercel e configurar domínios e subdomínios de ponta a ponta.",
           "Padronizei a prática de engenharia da equipa, ao impor code review em cada pull request, branching com GitFlow e ambientes baseados em Docker.",
+        ],
+      },
+      {
+        company: "DevTest",
+        location: "Luanda, Angola",
+        role: "Engenheiro de Software",
+        period: "Out 2024 a Dez 2025",
+        bullets: [
+          "Desenvolvi interfaces web com React.js, Next.js, Vite, TypeScript, Tailwind CSS, SCSS e Styled Components.",
+          "Desenvolvi aplicações mobile com React Native.",
+          "Participei no ERP de produção de café (Next.js, Hasura Cloud) e no Kibera, suite de gestão e facturação (Next.js, PayloadCMS).",
         ],
       },
       {

@@ -200,7 +200,7 @@ export function CVModern({ locale, withPhoto }: CVModernProps) {
 
           <MainSection title={data.experienceTitle}>
             {data.experience.map((job) => (
-              <View key={job.company} style={{ marginBottom: 5 }}>
+              <View key={`${job.company}-${job.period}`} style={{ marginBottom: 5 }}>
                 <Text style={styles.company}>{job.company}</Text>
                 <Text style={styles.role}>{job.role}</Text>
                 <Text style={styles.meta}>{job.location}  ·  {job.period}</Text>
