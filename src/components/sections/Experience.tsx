@@ -27,7 +27,7 @@ export function Experience() {
 
             return (
               <li
-                key={experience.company}
+                key={`${experience.company}-${experience.startDate}`}
                 className={`grid gap-4 md:grid-cols-[190px_1fr] md:gap-12 py-10 ${index > 0 ? "border-t border-line" : ""}`}
               >
                 <div className="font-mono text-xs text-soft space-y-1.5 md:pt-1.5">

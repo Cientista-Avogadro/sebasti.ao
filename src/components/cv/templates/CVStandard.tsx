@@ -209,7 +209,7 @@ export function CVStandard({ locale, withPhoto }: CVStandardProps) {
 
         <Section title={data.experienceTitle}>
           {data.experience.map((job) => (
-            <View key={job.company} style={{ marginBottom: 6 }}>
+            <View key={`${job.company}-${job.period}`} style={{ marginBottom: 6 }}>
               <View style={styles.companyRow}>
                 <Text style={styles.company}>{job.company}</Text>
                 <Text style={styles.location}>{job.location}</Text>
